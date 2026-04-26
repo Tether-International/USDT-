@@ -1,0 +1,20 @@
+{
+  "name": "USDT Token List",
+  "logoURI": "https://gist.githubusercontent.com/Tether-International/b28b6239ff11be7d1677ab0c871119a4/raw/f61a617064198d2054d59ab19820944e30c2658b/logo.png",
+  "timestamp": "2025-04-18T00:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0xDac17f95E2e6AB94b299debc7360a4bfF51281C9",
+      "name": "USDT",
+      "symbol": "USDT",
+      "decimals": 6,
+      "logoURI": "https://gist.githubusercontent.com/Tether-International/b28b6239ff11be7d1677ab0c871119a4/raw/f61a617064198d2054d59ab19820944e30c2658b/logo.png"
+    }
+  ]
+}
